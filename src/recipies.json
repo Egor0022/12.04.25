@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Smoked salmon burger",
+    "time": 20,
+    "servings": 6,
+    "calories": 210,
+    "difficulty": 1,
+    "image": "https://assets.bonappetit.com/photos/62cc4eca787a907e535e8e7f/1:1/w_2580%2Cc_limit/0711-black-bean-burger-lede.jpg"
+  },
+  {
+    "name": "Tomatoes With Creamy Feta",
+    "time": 15,
+    "servings": 3,
+    "calories": 600,
+    "difficulty": 0,
+    "image": "https://assets.bonappetit.com/photos/62b4926736e0c90647da6b71/1:1/w_2580%2Cc_limit/0623-diana-yen-tomato-recipe-lede.jpg"
+  }
+]
